@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nikoloz Baratashvili — .NET & Angular Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,700;1,300&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="./index.css">
+  <link rel="shortcut icon" href="../public/images/favicon.ico" type="image/x-icon">
+</head>
+<body>
+ 
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+ 
+  <!-- PROGRESS -->
+  <div class="progress-bar" id="progressBar"></div>
+ 
+  <!-- NAV -->
+  <nav class="topnav" id="topnav">
+    <a href="#hero" class="nav-logo">NB<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Stack</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#contact" class="nav-cta">Hire Me</a></li>
+    </ul>
+  </nav>
+ 
+  <!-- SIDE SOCIALS -->
+  <div class="side-socials">
+    <a href="https://www.linkedin.com/in/nikoloz-baratashvili" target="_blank"><i class="bi bi-linkedin"></i></a>
+    <a href="https://github.com/nikabara" target="_blank"><i class="bi bi-github"></i></a>
+    <a href="mailto:nick@example.com"><i class="bi bi-envelope"></i></a>
+  </div>
+ 
+  <!-- ========================
+       HERO
+  ======================== -->
+  <section id="hero">
+    <div class="hero-grid"></div>
+    <div class="hero-glow"></div>
+ 
+    <div class="hero-content">
+      <div class="hero-tag">Available for work &nbsp;&nbsp; Tbilisi, Georgia</div>
+      <h1 class="hero-name">
+        Nikoloz
+        <span class="accent-line">Baratashvili</span>
+      </h1>
+      <p class="hero-sub">Full-Stack Engineer &nbsp;·&nbsp; .NET &amp; Angular Specialist &nbsp;·&nbsp; BBA @ Caucasus University</p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="CV_English.pdf" target="_blank" class="btn-outline">Download CV</a>
+      </div>
+    </div>
+ 
+    <div class="scroll-hint">
+      <div class="scroll-line"></div>
+      Scroll
+    </div>
+  </section>
+ 
+  <!-- MARQUEE -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span class="marquee-item">.NET 9</span><span class="marquee-item accent">✦</span>
+      <span class="marquee-item">ANGULAR</span><span class="marquee-item accent">✦</span>
+      <span class="marquee-item">C#</span><span class="marquee-item accent">✦</span>
+      <span class="marquee-item">SQL SERVER</span><span class="marquee-item accent">✦</span>
+      <span class="marquee-item">REST API</span><span class="marquee-item accent">✦</span>
+      <span class="marquee-item">ENTITY FRAMEWORK</span><span class="marquee-item accent">✦</span>
+      <span class="marquee-item">RXJS</span><span class="marquee-item accent">✦</span>
+      <span class="marquee-item">TYPESCRIPT</span><span class="marquee-item accent">✦</span>
+      <span class="marquee-item">FULL STACK</span><span class="marquee-item accent">✦</span>
+      <span class="marquee-item">IFRS ANALYSIS</span><span class="marquee-item accent">✦</span>
+      <!-- duplicate for seamless loop -->
+      <span class="marquee-item">.NET 9</span><span class="marquee-item accent">✦</span>
+      <span class="marquee-item">ANGULAR</span><span class="marquee-item accent">✦</span>
+      <span class="marquee-item">C#</span><span class="marquee-item accent">✦</span>
+      <span class="marquee-item">SQL SERVER</span><span class="marquee-item accent">✦</span>
+      <span class="marquee-item">REST API</span><span class="marquee-item accent">✦</span>
+      <span class="marquee-item">ENTITY FRAMEWORK</span><span class="marquee-item accent">✦</span>
+      <span class="marquee-item">RXJS</span><span class="marquee-item accent">✦</span>
+      <span class="marquee-item">TYPESCRIPT</span><span class="marquee-item accent">✦</span>
+      <span class="marquee-item">FULL STACK</span><span class="marquee-item accent">✦</span>
+      <span class="marquee-item">IFRS ANALYSIS</span><span class="marquee-item accent">✦</span>
+    </div>
+  </div>
+ 
+  <!-- ========================
+       ABOUT
+  ======================== -->
+  <section id="about">
+    <div class="container" style="position:relative">
+      <div class="section-number">01</div>
+      <div class="section-label reveal">Discover</div>
+      <h2 class="section-title reveal reveal-delay-1">About Me</h2>
+      <div class="about-grid">
+        <div class="about-image-wrap reveal reveal-delay-1">
+          <div class="about-image-box" 
+          style="
+          background-image: url('../public/images/portfolio_image.jpg');
+          background-position: center;
+          background-repeat: no-repeat;
+          background-size: cover;
+          "></div>
+          <div class="about-deco"></div>
+          <div class="about-deco2"></div>
+        </div>
+        <div>
+          <p class="about-text reveal reveal-delay-2">
+            I'm a first-year BBA student at Caucasus University (4.0 GPA) and a self-driven full-stack engineer specialising in the <strong style="color:var(--text)">.NET ecosystem</strong> and <strong style="color:var(--text)">Angular</strong>. I thrive at the intersection of robust backend architecture and reactive, signal-driven frontends — turning complex business requirements into clean, scalable software.
+          </p>
+          <p class="about-text reveal reveal-delay-2" style="margin-top:-20px">
+            Beyond code, I bridge finance and technology: studying IFRS accounting standards, representing Georgia at UNESCO cultural programmes, and helping newbie developers. Every project I work on reflects attention to both engineering quality and real-world business impact.
+          </p>
+          <div class="info-grid reveal reveal-delay-3">
+            <div class="info-item">
+              <span class="info-label">Name</span>
+              <span class="info-val">Nikoloz Baratashvili</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">GPA</span>
+              <span class="info-val">4.0 / 4.0</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Education</span>
+              <span class="info-val">Caucasus University, BBA</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Location</span>
+              <span class="info-val">Tbilisi, Georgia</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Primary Stack</span>
+              <span class="info-val">.NET 9 · Angular · SQL</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">IT Cert Score</span>
+              <span class="info-val">888 / 1000</span>
+            </div>
+          </div>
+          <div class="reveal reveal-delay-4">
+            <a href="CV_English.pdf" target="_blank" class="btn-primary">Download CV</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ========================
+       SKILLS / STACK
+  ======================== -->
+  <section id="skills">
+    <div class="container" style="position:relative">
+      <div class="section-number">02</div>
+      <div class="section-label reveal">Technical Expertise</div>
+      <h2 class="section-title reveal reveal-delay-1">Tech Stack</h2>
+ 
+      <div class="skills-wrapper reveal reveal-delay-2">
+        <div class="skill-group">
+          <div class="skill-group-title"><i class="bi bi-server"></i> Backend</div>
+          <div class="skill-tags">
+            <span class="skill-tag">.NET 9</span>
+            <span class="skill-tag">C#</span>
+            <span class="skill-tag">ASP.NET Core</span>
+            <span class="skill-tag">Entity Framework Core</span>
+            <span class="skill-tag">REST API</span>
+            <span class="skill-tag">SignalR</span>
+            <span class="skill-tag">Dapper</span>
+            <span class="skill-tag">JWT Auth</span>
+            <span class="skill-tag">LINQ</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-group-title"><i class="bi bi-window"></i> Frontend</div>
+          <div class="skill-tags">
+            <span class="skill-tag">Angular 17+</span>
+            <span class="skill-tag">Angular Signals</span>
+            <span class="skill-tag">TypeScript</span>
+            <span class="skill-tag">RxJS</span>
+            <span class="skill-tag">HTML5 / CSS3</span>
+            <span class="skill-tag">Bootstrap</span>
+            <span class="skill-tag">Angular Material</span>
+            <span class="skill-tag">Tailwind</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-group-title"><i class="bi bi-database"></i> Data & DevOps</div>
+          <div class="skill-tags">
+            <span class="skill-tag">SQL Server</span>
+            <span class="skill-tag">PostgreSQL</span>
+            <span class="skill-tag">Git / GitHub</span>
+            <span class="skill-tag">Docker</span>
+            <span class="skill-tag">Azure</span>
+            <span class="skill-tag">Swagger / OpenAPI</span>
+            <span class="skill-tag">Postman</span>
+            <span class="skill-tag">Unit Testing</span>
+          </div>
+        </div>
+      </div>
+ 
+      <!-- Proficiency Bars -->
+      <div class="proficiency-row reveal reveal-delay-3">
+        <div class="prof-item">
+          <div class="prof-header">
+            <span class="prof-name">C# / .NET Ecosystem</span>
+            <span class="prof-pct">88%</span>
+          </div>
+          <div class="prof-bar"><div class="prof-fill" data-width="88"></div></div>
+        </div>
+        <div class="prof-item">
+          <div class="prof-header">
+            <span class="prof-name">Angular / TypeScript</span>
+            <span class="prof-pct">85%</span>
+          </div>
+          <div class="prof-bar"><div class="prof-fill" data-width="85"></div></div>
+        </div>
+        <div class="prof-item">
+          <div class="prof-header">
+            <span class="prof-name">SQL & Database Design</span>
+            <span class="prof-pct">80%</span>
+          </div>
+          <div class="prof-bar"><div class="prof-fill" data-width="80"></div></div>
+        </div>
+        <div class="prof-item">
+          <div class="prof-header">
+            <span class="prof-name">REST API Architecture</span>
+            <span class="prof-pct">87%</span>
+          </div>
+          <div class="prof-bar"><div class="prof-fill" data-width="87"></div></div>
+        </div>
+        <div class="prof-item">
+          <div class="prof-header">
+            <span class="prof-name">System Architecture</span>
+            <span class="prof-pct">75%</span>
+          </div>
+          <div class="prof-bar"><div class="prof-fill" data-width="75"></div></div>
+        </div>
+        <div class="prof-item">
+          <div class="prof-header">
+            <span class="prof-name">Financial Analysis (IFRS)</span>
+            <span class="prof-pct">70%</span>
+          </div>
+          <div class="prof-bar"><div class="prof-fill" data-width="70"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ========================
+       SERVICES
+  ======================== -->
+  <section id="services">
+    <div class="container" style="position:relative">
+      <div class="section-number">03</div>
+      <div class="section-label reveal">What I Offer</div>
+      <h2 class="section-title reveal reveal-delay-1">My Services</h2>
+      <div class="services-grid">
+        <div class="service-card reveal reveal-delay-1">
+          <span class="service-num">01</span>
+          <i class="bi bi-cpu service-icon"></i>
+          <h3 class="service-title">Backend Engineering</h3>
+          <p class="service-text">Production-grade REST APIs with ASP.NET Core, clean architecture patterns, Entity Framework ORM, JWT authentication, and SQL Server. Focused on performance, security, and maintainability.</p>
+        </div>
+        <div class="service-card reveal reveal-delay-2">
+          <span class="service-num">02</span>
+          <i class="bi bi-window-stack service-icon"></i>
+          <h3 class="service-title">Angular Frontend</h3>
+          <p class="service-text">Reactive frontends built with Angular 17+, Signals, RxJS, and modern component architecture. Fast, accessible UIs with lazy loading, state management, and Angular Material.</p>
+        </div>
+        <div class="service-card reveal reveal-delay-3">
+          <span class="service-num">03</span>
+          <i class="bi bi-graph-up-arrow service-icon"></i>
+          <h3 class="service-title">Finance & Analysis</h3>
+          <p class="service-text">Financial statement analysis under IFRS standards, comparative data auditing, and automation of reporting workflows — bridging accounting precision with software engineering.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ========================
+       PROJECTS
+  ======================== -->
+  <section id="projects">
+    <div class="container" style="position:relative">
+      <div class="section-number">04</div>
+      <div class="section-label reveal">Portfolio</div>
+      <h2 class="section-title reveal reveal-delay-1">Featured Projects</h2>
+ 
+      <div class="projects-list">
+ 
+        <a href="https://github.com/nikabara/RailwayTicketsAPI" target="_blank" class="project-item reveal">
+          <div>
+            <div class="project-meta">
+              <span class="project-type">Full-Stack</span>
+              <span class="project-year">· 2024</span>
+            </div>
+            <h3 class="project-title">Railway Tickets API</h3>
+            <p class="project-desc">A comprehensive RESTful backend for a railway ticket booking platform. Features route management, real-time seat availability, ticket reservation flows, and user authentication with role-based access control.</p>
+            <div class="project-stack">
+              <span class="stack-tag">.NET 9</span>
+              <span class="stack-tag">C#</span>
+              <span class="stack-tag">ASP.NET Core</span>
+              <span class="stack-tag">Entity Framework</span>
+              <span class="stack-tag">SQL Server</span>
+              <span class="stack-tag">JWT</span>
+              <span class="stack-tag">REST API</span>
+            </div>
+          </div>
+          <i class="bi bi-arrow-up-right project-arrow"></i>
+        </a>
+ 
+        <a href="https://github.com/nikabara/train-tickets-shop" target="_blank" class="project-item reveal reveal-delay-1">
+          <div>
+            <div class="project-meta">
+              <span class="project-type">Frontend</span>
+              <span class="project-year">· 2024</span>
+            </div>
+            <h3 class="project-title">Train Tickets Shop</h3>
+            <p class="project-desc">Angular-powered customer-facing application for the railway ticketing system. Reactive UI with seat selection, route search, booking flow, and integration with the Railway Tickets API backend.</p>
+            <div class="project-stack">
+              <span class="stack-tag">Angular 17+</span>
+              <span class="stack-tag">TypeScript</span>
+              <span class="stack-tag">RxJS</span>
+              <span class="stack-tag">Angular Signals</span>
+              <span class="stack-tag">Angular Material</span>
+              <span class="stack-tag">HTTP Client</span>
+            </div>
+          </div>
+          <i class="bi bi-arrow-up-right project-arrow"></i>
+        </a>
+ 
+        <a href="https://github.com/nikabara/train-tickets-shop-admin-panel" target="_blank" class="project-item reveal reveal-delay-2">
+          <div>
+            <div class="project-meta">
+              <span class="project-type">Admin Dashboard</span>
+              <span class="project-year">· 2024</span>
+            </div>
+            <h3 class="project-title">Train Tickets Admin Panel</h3>
+            <p class="project-desc">Dedicated admin dashboard for the railway platform. Full CRUD operations for routes, schedules, and user management. Protected with role-based access control and real-time data views.</p>
+            <div class="project-stack">
+              <span class="stack-tag">Angular</span>
+              <span class="stack-tag">TypeScript</span>
+              <span class="stack-tag">RBAC</span>
+              <span class="stack-tag">Angular Guards</span>
+              <span class="stack-tag">Dashboard UI</span>
+            </div>
+          </div>
+          <i class="bi bi-arrow-up-right project-arrow"></i>
+        </a>
+ 
+        <a href="https://github.com/nikabara/HR-Management-studio" target="_blank" class="project-item reveal reveal-delay-3">
+          <div>
+            <div class="project-meta">
+              <span class="project-type">Enterprise Tool</span>
+              <span class="project-year">· 2024</span>
+            </div>
+            <h3 class="project-title">HR Management Studio</h3>
+            <p class="project-desc">A full-featured human resources management system handling employee records, department structures, payroll data, and performance tracking. Built with an emphasis on data integrity and enterprise-grade architecture.</p>
+            <div class="project-stack">
+              <span class="stack-tag">.NET</span>
+              <span class="stack-tag">C#</span>
+              <span class="stack-tag">SQL Server</span>
+              <span class="stack-tag">Angular</span>
+              <span class="stack-tag">Entity Framework</span>
+              <span class="stack-tag">REST API</span>
+            </div>
+          </div>
+          <i class="bi bi-arrow-up-right project-arrow"></i>
+        </a>
+ 
+      </div>
+ 
+      <div style="text-align:center; margin-top:48px" class="reveal">
+        <a href="https://github.com/nikabara" target="_blank" class="btn-outline">
+          <i class="bi bi-github"></i>&nbsp; View All on GitHub
+        </a>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ========================
+       EXPERIENCE / EDUCATION
+  ======================== -->
+  <section id="experience">
+    <div class="container" style="position:relative">
+      <div class="section-number">05</div>
+      <div class="section-label reveal">Background</div>
+      <h2 class="section-title reveal reveal-delay-1">Experience &amp; Education</h2>
+ 
+      <div class="exp-grid">
+        <div class="reveal reveal-delay-1">
+          <div class="section-label" style="margin-bottom:32px">Work Experience</div>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-date">2023 — Present</div>
+              <div class="timeline-role">Full-Stack Developer</div>
+              <div class="timeline-org">Freelance / Open Source</div>
+              <p class="timeline-desc">Designing and building full-stack systems with .NET backends and Angular frontends. Delivered multi-module applications including the Railway ticketing ecosystem (API + customer shop + admin panel) and HR Management Studio.</p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-date">2022 — 2023</div>
+              <div class="timeline-role">Junior .NET Developer</div>
+              <div class="timeline-org">Personal Projects & Learning</div>
+              <p class="timeline-desc">Deep-dived into the .NET ecosystem — mastering C#, ASP.NET Core, Entity Framework, and relational database design. Built foundational CRUD APIs and practiced clean architecture patterns.</p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-date">Ongoing</div>
+              <div class="timeline-role">UNESCO Cultural Representative</div>
+              <div class="timeline-org">International Level</div>
+              <p class="timeline-desc">International representation in UNESCO-affiliated cultural programmes — coordinating cross-border events and leading delegations, developing strong project management and leadership skills alongside technical work.</p>
+            </div>
+          </div>
+        </div>
+ 
+        <div class="reveal reveal-delay-2">
+          <div class="section-label" style="margin-bottom:32px">Education</div>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-date">2025 — Present</div>
+              <div class="timeline-role">BBA, Business Administration</div>
+              <div class="timeline-org">Caucasus University — GPA 4.0 / 4.0</div>
+              <p class="timeline-desc">Studying financial analysis, IFRS accounting standards, management theory, and data-driven decision making. Applying financial literacy directly to software product strategy and business problem solving.</p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-date">2024</div>
+              <div class="timeline-role">IT Specialist Certification</div>
+              <div class="timeline-org">Certiport / Pearson VUE — Score: 888/1000</div>
+              <p class="timeline-desc">Internationally recognised IT certification covering software development fundamentals, networks, and computing concepts. Top-percentile score demonstrating broad technical proficiency.</p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-date">Self-Directed</div>
+              <div class="timeline-role">Advanced .NET & Angular Mastery</div>
+              <div class="timeline-org">Continuous Learning</div>
+              <p class="timeline-desc">Ongoing deep specialisation in Microsoft's .NET 9 runtime, Angular 17+ Signals architecture, SQL Server performance tuning, and distributed systems design. Supplemented by Microsoft Learn paths and building real production systems.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ========================
+       CERTIFICATIONS & LANGUAGES
+  ======================== -->
+  <section id="certifications">
+    <div class="container" style="position:relative">
+      <div class="section-number">06</div>
+      <div class="section-label reveal">Additional Studies</div>
+      <h2 class="section-title reveal reveal-delay-1">Certifications &amp; Languages</h2>
+ 
+      <div class="cert-grid reveal reveal-delay-2">
+        <div class="cert-card">
+          <div class="cert-icon"><i class="bi bi-patch-check-fill"></i></div>
+          <div class="cert-body">
+            <div class="cert-name">IT Specialist — Software Development</div>
+            <div class="cert-issuer">Certiport / Pearson VUE · 2023</div>
+            <span class="cert-score">888 / 1000</span>
+          </div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-icon"><i class="bi bi-microsoft"></i></div>
+          <div class="cert-body">
+            <div class="cert-name">Microsoft .NET Developer Path</div>
+            <div class="cert-issuer">Microsoft Learn · Ongoing</div>
+            <span class="cert-score">In Progress</span>
+          </div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-icon"><i class="bi bi-book-half"></i></div>
+          <div class="cert-body">
+            <div class="cert-name">IFRS Financial Statement Analysis</div>
+            <div class="cert-issuer">Caucasus University · 2025–Present</div>
+            <span class="cert-score">Academic</span>
+          </div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-icon"><i class="bi bi-globe2"></i></div>
+          <div class="cert-body">
+            <div class="cert-name">UNESCO International Cultural Programme</div>
+            <div class="cert-issuer">International Delegation · Ongoing</div>
+            <span class="cert-score">Representative</span>
+          </div>
+        </div>
+      </div>
+ 
+      <div class="lang-row reveal reveal-delay-3">
+        <div class="section-label" style="margin-bottom:24px">Languages</div>
+        <div class="lang-grid">
+          <div class="lang-item">
+            <span class="lang-flag">🇬🇧</span>
+            <div class="lang-info">
+              <div class="lang-name">English</div>
+              <div class="lang-level">Professional Proficiency · C1</div>
+            </div>
+          </div>
+          <div class="lang-item">
+            <span class="lang-flag">🇬🇪</span>
+            <div class="lang-info">
+              <div class="lang-name">Georgian</div>
+              <div class="lang-level">Native · C2</div>
+            </div>
+          </div>
+          <div class="lang-item">
+            <span class="lang-flag">🇩🇪</span>
+            <div class="lang-info">
+              <div class="lang-name">German</div>
+              <div class="lang-level">Elementary · A2</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ========================
+       CONTACT
+  ======================== -->
+  <section id="contact">
+    <div class="container" style="position:relative">
+      <div class="section-number">07</div>
+      <div class="section-label reveal">Get In Touch</div>
+      <h2 class="section-title reveal reveal-delay-1">Let's Build Something</h2>
+ 
+      <div class="contact-inner">
+        <div class="reveal reveal-delay-1">
+          <p class="contact-intro">
+            Whether you have a .NET backend that needs scaling, an Angular app that needs modernising, or a greenfield project to kick off — I'm open to freelance engagements, internships, and full-time roles. Drop me a message.
+          </p>
+          <div class="contact-links">
+            <a href="https://www.linkedin.com/in/nikoloz-baratashvili" target="_blank" class="contact-link">
+              <i class="bi bi-linkedin"></i>
+              <span>nikoloz-baratashvili</span>
+              <span class="contact-link-label">LinkedIn</span>
+            </a>
+            <a href="https://github.com/nikabara" target="_blank" class="contact-link">
+              <i class="bi bi-github"></i>
+              <span>github.com/nikabara</span>
+              <span class="contact-link-label">GitHub</span>
+            </a>
+            <a href="mailto:hello@nikolozbaratashvili.dev" class="contact-link">
+              <i class="bi bi-envelope"></i>
+              <span>hello@nikolozbaratashvili.dev</span>
+              <span class="contact-link-label">Email</span>
+            </a>
+          </div>
+        </div>
+ 
+        <div class="contact-form reveal reveal-delay-2">
+          <div class="form-row">
+            <div class="form-field">
+              <label class="form-label">Name</label>
+              <input type="text" class="form-input" placeholder="Your name" />
+            </div>
+            <div class="form-field">
+              <label class="form-label">Email</label>
+              <input type="email" class="form-input" placeholder="your@email.com" />
+            </div>
+          </div>
+          <div class="form-field">
+            <label class="form-label">Subject</label>
+            <input type="text" class="form-input" placeholder="Project inquiry, collaboration..." />
+          </div>
+          <div class="form-field">
+            <label class="form-label">Message</label>
+            <textarea class="form-textarea" placeholder="Tell me about your project..."></textarea>
+          </div>
+          <button class="form-submit">Send Message &nbsp;<i class="bi bi-arrow-up-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <span class="footer-logo">NB<span>.</span></span>
+        <span class="footer-copy">© 2026 Nikoloz Baratashvili · Built with HTML, CSS &amp; JS</span>
+        <div class="footer-socials">
+          <a href="https://www.linkedin.com/in/nikoloz-baratashvili" target="_blank"><i class="bi bi-linkedin"></i></a>
+          <a href="https://github.com/nikabara" target="_blank"><i class="bi bi-github"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./index.js"></script>
+</body>
+</html>
